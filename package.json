@@ -1,0 +1,10 @@
+{
+  "name": "msf",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "node dev.mjs",
+    "build": "node dev.mjs build"
+  }
+}
